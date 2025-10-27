@@ -1,0 +1,21 @@
+leftnav:
+- identifier: 4fdaa284-efdd-57be-301c-e0ea1bdd5046
+  name: Syllabus
+  pageRef: /pages/syllabus
+  weight: 10
+- identifier: 187557cb-b45f-5361-0a41-62dd584d2c58
+  name: Calendar
+  pageRef: /pages/calendar
+  weight: 20
+- identifier: 3c5aaa10-c718-5232-547b-9200b5cdd510
+  name: Readings
+  pageRef: /pages/readings
+  weight: 30
+- identifier: 922088d3-b9d9-5496-c69c-eb2e9accb125
+  name: Assignments
+  pageRef: /pages/assignments
+  weight: 40
+- identifier: c0a34ee0-c4cf-6639-2041-e8bc40e217f5
+  name: Related Resources
+  pageRef: /pages/related-resources
+  weight: 50
